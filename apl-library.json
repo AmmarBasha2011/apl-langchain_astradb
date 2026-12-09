@@ -1,20 +1,20 @@
 {
-  "name": "langchain_astradb",
-  "package": "langchain-astradb",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_astradb — مكتبة langchain_astradb للغة APL للغة APL",
-  "description": "مكتبة langchain_astradb للغة APL. كلمات عربية للغة APL تلف حزمة langchain_astradb.",
-  "entry": "langchain_astradb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-astradb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_astradb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_astradb"
+ "name": "langchain_astradb",
+ "package": "langchain-astradb",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_astradb للغة APL",
+ "description": "مكتبة langchain_astradb للغة APL. كلمات عربية للغة APL تلف حزمة langchain_astradb.",
+ "entry": "langchain_astradb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-astradb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_astradb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_astradb"
 }
